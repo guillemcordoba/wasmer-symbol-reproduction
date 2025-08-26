@@ -22,5 +22,5 @@ tauri = { version = "2", features = [] }
 tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-wasmer = { version = "6", features = ["v8"], default-features = false }
+wasmer = { git = "https://github.com/guillemcordoba/wasmer", branch = "fix-mobile", features = ["v8"], default-features = false }
 anyhow = "1"
